@@ -1,0 +1,6 @@
+pytrends
+pandas
+numpy
+matplotlib
+scikit-learn
+jupyter
